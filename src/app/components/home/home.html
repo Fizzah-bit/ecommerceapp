@@ -1,0 +1,131 @@
+<div class="banner">
+  <!-- Background Image Section -->
+  <div class="banner-image">
+    <img src="/assets/1stpic.png" alt="New Collection" />
+  </div>
+  <!-- Overlay Content -->
+  <div class="banner-content">
+    <span class="small-text">New Arrival</span>
+    <h2>Discover Our <br><span>New Collection</span></h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut elit tellus, luctus nec ullamcorper mattis.</p>
+    <a href="#" class="btn">BUY NOW</a>
+  </div>
+</div>
+
+<div class="browse">
+  <h1>Browse The Range</h1>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+</div>
+<!-- Dynamic Range -->
+<div class="range-container">
+  <div class="range-item" *ngFor="let slide of sliderImages | slice:0:3">
+    <img [src]="slide.image" [alt]="slide.name">
+    <h5>{{slide.name}}</h5>
+  </div>
+</div>
+<div class="products-section">
+  <h2>Our Products</h2>
+  <div class="product-grid">
+    <!-- Products Loop -->
+    <div
+      class="product-card"
+      *ngFor="let product of products"
+      [routerLink]="['/product', product.id]"
+      style="cursor: pointer;"
+    >
+      <!-- Product Image -->
+      <div class="product-image">
+        <img [src]="product.image" [alt]="product.name" />
+      </div>
+
+      <!-- Product Info -->
+<div class="product-info">
+  <h3>{{ product.name }}</h3>
+  <p>{{ product.desc }}</p>
+  <p class="price">
+    Rp {{ product.price | number:'1.0-0' }}
+    <span *ngIf="product.oldPrice" class="old-price">
+      Rp {{ product.oldPrice | number:'1.0-0' }}
+    </span>
+    <span *ngIf="product.discount" class="discount-tag">
+      -{{ product.discount }}%
+    </span>
+  </p>
+</div>
+    </div>
+  </div>
+
+  <div class="show-more-wrapper">
+    <button class="show-more-btn">Show More</button>
+  </div>
+</div>
+
+<div class="inspiration">
+  <!-- Left content -->
+  <div class="inspiration-content">
+    <h2>50+ Beautiful Rooms <br><span>Inspiration</span></h2>
+    <p>Our designer already made a lot of beautiful prototype of rooms that inspire you.</p>
+    <a href="#" class="btn">Explore More</a>
+  </div>
+
+  <!-- Dynamic room cards -->
+  <div class="room-slider">
+    <div class="room-card" *ngFor="let slide of sliderImages | slice:11:13; let i = index">
+      <img [src]="slide.image" [alt]="slide.name" class="room-img">
+
+      <!-- Room info sirf pehli image ke niche show hogi -->
+      <div class="room-info" *ngIf="i === 0">
+        <p>{{ slide.id }} — {{ slide.roomType }}</p>
+        <h3>{{ slide.name }}</h3>
+        <button class="arrow-btn">→</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Gallery -->
+<section class="gallery">
+  <h2>
+    <span class="grey-text">Share your setup with </span><br>
+    <span class="black-bold">#FuniroFurniture</span>
+  </h2>
+  <div class="gallery-container">
+    <img *ngFor="let slide of sliderImages | slice:13" [src]="slide.image" [alt]="slide.name">
+  </div>
+</section>
+<!-- footer -->
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>Funiro.</h3>
+      <p>400 University Drive Suite 200 Coral <br> Gables, <br> FL 33134 USA </p>
+    </div>
+     <!-- Links -->
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+     <!-- Help -->
+    <div class="footer-help">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Payment Options</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Privacy Policies</a></li>
+      </ul>
+    </div> 
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <form> <input type="email" placeholder="Enter Your Email Address"> <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>2023 Funiro. All rights reserved</p>
+  </div>
+</footer>

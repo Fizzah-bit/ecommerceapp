@@ -1,0 +1,72 @@
+<nav class="navbar">
+  <div class="logo">
+    <img src="assets/Logo.png" alt="Logo" />
+    <span>Furniro</span>
+  </div>
+  <ul class="nav-links">
+    <li><a routerLink="/home" routerLinkActive="active">Home</a></li>
+    <li><a routerLink="/shop" routerLinkActive="active">Shop</a></li>
+    <li><a routerLink="/contact" routerLinkActive="active">Contact</a></li>
+    <li><a routerLink="/cart" routerLinkActive="active">Cart</a></li>
+    <li><a routerLink="/about" routerLinkActive="active">About</a></li>
+   <li><a routerLink="/checkout" routerLinkActive="active">Checkout</a></li>
+  <li><a routerLink="/blog" routerLinkActive="active">blog</a></li>
+  </ul>
+ <div class="nav-icons">
+  <a routerLink="/account">
+    <img src="/icons/user (1).png" alt="User" />
+  </a>
+  <a routerLink="/search">
+    <img src="/icons/user (3).png" alt="Search" />
+  </a>
+  <a routerLink="/wishlist">
+    <img src="/icons/user (2).png" alt="Wishlist" />
+  </a>
+  <a >
+    <img (click)="cartVisible = true" src="/icons/user (4).png" alt="Cart" />
+  </a>
+</div>
+
+</nav>
+<p-dialog 
+  [(visible)]="cartVisible" 
+  [modal]="true" 
+  [style]="{width: '400px'}"
+  [closable]="false"
+  [position]="'right'" >   
+  <!-- Custom Header -->
+  <ng-template pTemplate="header">
+    <div class="cart-header">
+      <span>Your Cart</span>
+      <button class="close-btn" (click)="cartVisible = false">✖</button>
+    </div>
+  </ng-template>
+  <!-- Body -->
+  <div *ngIf="true; else emptyCart">
+    <!-- Product Card 1 -->
+    <div class="cart-card">
+      <img src="/assets/cart2.png" alt="Product 1" />
+      <div class="cart-info">
+        <h4>Asgaard Sofa</h4>
+        <p>$250</p>
+        <button Button label="Remove" class="p-button-text p-button-danger"></button>
+      </div>
+    </div>
+    <!-- Product Card 2 -->
+    <div class="cart-card">
+      <img src="/assets/cart3.png" alt="Product 2" />
+      <div class="cart-info">
+        <h4>Wooden Chair</h4>
+        <p>$120</p>
+        <button pButton label="Remove" class="p-button-text p-button-danger"></button>
+      </div>
+    </div>
+    <!-- Checkout Button -->
+    <div class="checkout-row">
+      <button pButton label="Checkout" class="p-button-success"></button>
+    </div>
+  </div>
+  <ng-template #emptyCart>
+    <p>No items in your cart.</p>
+  </ng-template>
+</p-dialog>

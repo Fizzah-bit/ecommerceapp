@@ -1,0 +1,187 @@
+<div class="hero">
+  <img src="/assets/shop1.png" alt="Hero Banner">
+</div>
+<div class="filter-bar">
+  <div class="filter-left">
+    <p>Showing 1–16 of 32 results</p>
+  </div>
+  <div class="filter-right">
+    <label for="show">Show</label>
+    <select id="show">
+      <option value="16">16</option>
+      <option value="32">32</option>
+      <option value="48">48</option>
+    </select>
+    <label for="sort">Short by</label>
+    <select id="sort">
+      <option value="default">Default</option>
+      <option value="price-low">Price: Low to High</option>
+      <option value="price-high">Price: High to Low</option>
+      <option value="latest">Latest</option>
+    </select>
+  </div>
+</div>
+<br>
+<div class="shop-container">
+
+  <!-- Row 1 -->
+  <div class="range-container">
+    <div>
+      <a [routerLink]="['/product', 1]">
+        <img src="/assets/shop2 (1).png" alt="Product 1">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 2]">
+        <img src="/assets/shop2 (2).png" alt="Product 2">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 3]">
+        <img src="/assets/shop2 (3).png" alt="Product 3">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 4]">
+        <img src="/assets/shop2 (4).png" alt="Product 4">
+      </a>
+    </div>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="range-container">
+    <div>
+      <a [routerLink]="['/product', 5]">
+        <img src="/assets/shop2 (5).png" alt="Product 5">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 6]">
+        <img src="/assets/shop2 (5).png" alt="Product 6">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 7]">
+        <img src="/assets/6thpic (6).png" alt="Product 7">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 8]">
+        <img src="/assets/shop2 (5).png" alt="Product 8">
+      </a>
+    </div>
+  </div>
+
+  <!-- Row 3 -->
+  <div class="range-container">
+    <div>
+      <a [routerLink]="['/product', 9]">
+        <img src="/assets/shop2 (5).png" alt="Product 9">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 10]">
+        <img src="/assets/shop2 (6).png" alt="Product 10">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 11]">
+        <img src="/assets/shop2 (8).png" alt="Product 11">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 12]">
+        <img src="/assets/shop2 (4).png" alt="Product 12">
+      </a>
+    </div>
+  </div>
+
+  <!-- Row 4 -->
+  <div class="range-container">
+    <div>
+      <a [routerLink]="['/product', 13]">
+        <img src="/assets/shop2 (3).png" alt="Product 13">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 14]">
+        <img src="/assets/shop2 (7).png" alt="Product 14">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 15]">
+        <img src="/assets/shop2 (4).png" alt="Product 15">
+      </a>
+    </div>
+    <div>
+      <a [routerLink]="['/product', 16]">
+        <img src="/assets/shop2 (6).png" alt="Product 16">
+      </a>
+    </div>
+  </div>
+
+</div>
+<br><br>
+<br><br>
+<div class="pagination">
+  <a href="#" class="page active">1</a>
+  <a href="#" class="page">2</a>
+  <a href="#" class="page">3</a>
+  <a href="#" class="page">Next</a>
+</div>
+<footer class="footer">
+  <div class="footer-services">
+    <div class="service">
+      <h4>High Quality</h4>
+      <p>crafted from top materials</p>
+    </div>
+    <div class="service">
+      <h4>Warranty Protection</h4>
+      <p>Over 2 years</p>
+    </div>
+    <div class="service">
+      <h4>Free Shipping</h4>
+      <p>Order over 150 $</p>
+    </div>
+    <div class="service">
+      <h4>24 / 7 Support</h4>
+      <p>Dedicated support</p>
+    </div>
+  </div>
+  <div class="footer-container">
+    <div class="footer-left">
+      <h3>Funiro.</h3>
+      <p>
+        400 University Drive Suite 200 Coral Gables,<br>
+        FL 33134 USA
+      </p>
+    </div>
+    <div class="footer-links">
+      <h4>Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-help">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Payment Options</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">Privacy Policies</a></li>
+      </ul>
+    </div>
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <form>
+        <input type="email" placeholder="Enter Your Email Address" />
+        <button type="submit">SUBSCRIBE</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>2023 Funiro. All rights reserved</p>
+  </div>
+</footer>

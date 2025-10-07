@@ -1,0 +1,137 @@
+/* navbar.component.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  border-bottom: 1px solid hwb(0 89% 10%);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+.logo img {
+  width: 30px;
+  margin-right: 8px;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+}
+.nav-links li a {
+  text-decoration: none;
+  color: black;
+  font-size: 16px; 
+  font-weight: 500;
+  padding: 10px 20px; 
+  transition: color 0.3s ease;
+  font-family: Poppins;
+}
+.nav-links li a.active,
+.nav-links li a:hover {
+  color: #d4a373; 
+}
+.nav-icons img {
+  width: 40px; 
+  height: 22px;
+  object-fit: contain;
+  margin: 0 10px;
+  cursor: pointer;
+}
+::ng-deep .p-dialog {
+  margin: 0; // center ka margin hata do
+  position: fixed !important;
+  right: 0 !important;
+  top: 0 !important;
+  height: 100vh !important;
+  border-radius: 0 !important;
+  max-height: 100vh !important;
+  background-color: hsl(0, 0%, 100%);
+
+  .p-dialog-content {
+    height: calc(100% - 50px); // header ke neeche fit
+    overflow-y: auto;
+    padding: 1.5rem;
+  }
+
+  .p-dialog-header {
+    background: #f8f9fa;
+    font-weight: 600;
+    border-bottom: 1px solid #ddd;
+    padding: 1rem;
+  }
+
+  .p-dialog-header-icon {
+    color: #555;
+    &:hover {
+      color: #000;
+    }
+  }
+}
+::ng-deep .p-dialog-mask {
+  backdrop-filter: blur(6px); 
+  background-color: rgba(250, 240, 240, 0.3); 
+}
+
+
+
+
+
+
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.close-btn {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cart-card {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin: 10px 0;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0px 2px 6px rgba(0,0,0,0.08);
+}
+
+.cart-card img {
+  width: 70px;
+  height: 70px;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-right: 12px;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.cart-info h4 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.cart-info p {
+  margin: 5px 0;
+  font-weight: bold;
+  color: #444;
+}
+
+.checkout-row {
+  text-align: center;
+  margin-top: 15px;
+}

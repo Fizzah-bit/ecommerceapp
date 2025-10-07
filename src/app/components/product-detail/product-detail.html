@@ -1,0 +1,10 @@
+<div *ngIf="product; else loading">
+  <h2>{{ product.name }}</h2>
+  <p class="price">Rs. {{ product.price | number }}</p>
+  <p>{{ product.description }}</p>
+  <img [src]="product.images[0]" alt="{{ product.name }}">
+</div>
+
+<ng-template #loading>
+  <p>Loading product details...</p>
+</ng-template>

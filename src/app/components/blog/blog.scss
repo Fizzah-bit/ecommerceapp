@@ -1,0 +1,261 @@
+.hero img {
+  width: 100%; 
+}
+.container {
+  display: flex;
+  max-width: 1100px;
+  margin: 30px auto;
+  gap: 30px;
+}
+.content {
+  flex: 3;
+}
+.sidebar {
+  flex: 1;
+}
+
+/* Blog Post */
+.post {
+  margin-bottom: 40px;
+}
+.post img {
+  width: 100%;
+  border-radius: 8px;
+}
+.post-info {
+  margin: 10px 0;
+  font-size: 14px;
+  color: #777;
+}
+.post-info span {
+  margin-right: 30px;
+}
+.post h2 {
+  font-size: 22px;
+  margin: 10px 0;
+}
+.post p {
+  font-size: 15px;
+  color: #555;
+}
+.read-more {
+  display: inline-block;
+  margin-top: 10px;
+  color: #ff6600;
+  text-decoration: none;
+  font-weight: bold;
+}
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar */
+.sidebar .widget {
+  margin-bottom: 30px;
+}
+.sidebar h3 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+  font-weight: 600;
+}
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+.sidebar ul li {
+  margin-bottom: 10px;
+}
+.sidebar ul li a {
+  text-decoration: none;
+  color: #333;
+}
+.sidebar ul li a:hover {
+  color: #ff6600;
+}
+
+/* Categories */
+.categories {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.categories li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.categories li a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+.categories li a:hover {
+  color: #ff6600;
+}
+.categories span {
+  color: #888;
+  font-size: 13px;
+}
+
+/* Recent Posts */
+.recent-post {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.recent-post img {
+  width: 55px;
+  height: 55px;
+  border-radius: 5px;
+  object-fit: cover;
+  margin-right: 10px;
+}
+.post-info p {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+.post-info a {
+  text-decoration: none;
+  color: #333;
+  transition: 0.3s;
+}
+.post-info a:hover {
+  color: #ff6600;
+}
+.post-info span {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Pagination */
+.pagination {
+  justify-content: center;
+  display: flex;
+  gap: 30px;
+  margin-top: 20px;
+}
+.pagination a {
+  padding: 15px 20px;
+  background: #eeebea;
+  border-radius: 4px;
+  text-decoration: none;
+  color: #000;
+}
+.pagination a.active {
+  background: #d3824b;
+}
+.pagination a:hover {
+  background: #ff6600;
+  color: #ddc4c4;
+}
+
+/* Features Row */
+.features-row {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #fdf6ec;
+  padding: 25px 40px;
+  border-radius: 8px;
+}
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+}
+.feature i {
+  font-size: 26px;
+  color: #444;
+}
+.feature h4 {
+  font-size: 15px;
+  font-weight: 600;
+}
+.feature p {
+  font-size: 13px;
+  color: #666;
+}
+
+/* Footer */
+.footer {
+  background: #d6cdcd;
+  padding: 60px 60px 25px;
+  border-top: 1px solid #dfc5c5;
+}
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 2fr;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+.footer-brand h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+.footer-brand p {
+  font-size: 14px;
+  color: #584e4e;
+  line-height: 1.6;
+}
+.footer-links h4,
+.footer-help h4,
+.footer-newsletter h4 {
+  font-size: 15px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+.footer-links ul,
+.footer-help ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-links ul li,
+.footer-help ul li {
+  margin-bottom: 8px;
+}
+.footer-links a,
+.footer-help a {
+  text-decoration: none;
+  color: #181616;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.footer-links a:hover,
+.footer-help a:hover {
+  color: #000;
+}
+.newsletter-box {
+  display: flex;
+  border-bottom: 1px solid #000;
+  padding-bottom: 5px;
+}
+.newsletter-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 13px;
+  padding: 6px;
+}
+.newsletter-box button {
+  background: none;
+  border: none;
+  font-size: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+.footer-bottom {
+  border-top: 1px solid #c49797;
+  padding-top: 15px;
+  text-align: left;
+}
+.footer-bottom p {
+  font-size: 13px;
+  color: #3d3636;
+}

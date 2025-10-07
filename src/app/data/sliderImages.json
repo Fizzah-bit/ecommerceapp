@@ -1,0 +1,109 @@
+{
+  "sliderData": [
+    {
+      "id": 1,
+      "name": "Dining",
+      "image": "assets/2ndpic.png"
+    },
+    {
+      "id": 2,
+      "name": "Living",
+      "image": "assets/3rdpic.png"
+    },
+    {
+      "id": 3,
+      "name": "Bedroom",
+      "image": "assets/4rthpic.png"
+    },
+    {
+      "id": 4,
+      "name": "Product 1",
+      "image": "assets/5thpic (1).png"
+    },
+    {
+      "id": 5,
+      "name": "Product 2",
+      "image": "assets/5thpic (2).png"
+    },
+    {
+      "id": 6,
+      "name": "Product 3",
+      "image": "assets/5thpic (3).png"
+    },
+    {
+      "id": 7,
+      "name": "Product 4",
+      "image": "assets/5thpic (4).png"
+    },
+    {
+      "id": 8,
+      "name": "Product 5",
+      "image": "assets/5thpic (5).png"
+    },
+    {
+      "id": 9,
+      "name": "Product 6",
+      "image": "assets/5thpic (6).png"
+    },
+    {
+      "id": 10,
+      "name": "Product 7",
+      "image": "assets/5thpic (7).png"
+    },
+    {
+      "id": 11,
+      "name": "Product 8",
+      "image": "assets/5thpic (8).png"
+    },
+    {
+      "id": 12,
+      "name": "Room Inspiration 1",
+      "image": "assets/chairs1 (1).png"
+    },
+    {
+      "id": 13,
+      "name": "Room Inspiration 2",
+      "image": "assets/chairs1 (2).png"
+    },
+    {
+      "id": 14,
+      "name": "Gallery 1",
+      "image": "assets/6thpic (1).png"
+    },
+    {
+      "id": 15,
+      "name": "Gallery 2",
+      "image": "assets/6thpic (2).png"
+    },
+    {
+      "id": 16,
+      "name": "Gallery 3",
+      "image": "assets/6thpic (3).png"
+    },
+    {
+      "id": 17,
+      "name": "Gallery 4",
+      "image": "assets/6thpic (4).png"
+    },
+    {
+      "id": 18,
+      "name": "Gallery 5",
+      "image": "assets/6thpic (5).png"
+    },
+    {
+      "id": 19,
+      "name": "Gallery 6",
+      "image": "assets/6thpic (6).png"
+    },
+    {
+      "id": 20,
+      "name": "Gallery 7",
+      "image": "assets/6thpic.png"
+    },
+    {
+      "id": 21,
+      "name": "Gallery 8",
+      "image": "assets/6thpic3.png"
+    }
+  ]
+}
